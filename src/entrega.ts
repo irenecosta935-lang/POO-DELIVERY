@@ -1,4 +1,4 @@
-   import ValorInvalidoError from "./excecoes";
+   import {ValorInvalidoError} from "./excecoes";
    
    export class Entrega {
     private _id: number;
@@ -8,8 +8,8 @@
     private _entregue: boolean;
         constructor(id: number, destinatario: string, distanciakm: number, pesokg: number,){
             if (distanciakm <= 0 || pesokg <= 0) {
-                throw new ValorInvalidoError("Valores inválidos para a entrega");
-            }
+                 throw new ValorInvalidoError("Valores inválidos para a entrega");
+}
           this._id = id;
           this._destinatario = destinatario;
           this._distanciaKm = distanciakm;
