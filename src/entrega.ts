@@ -55,13 +55,13 @@
                     if (this._entregue == false) {
                         this._distanciaKm = novaDistancia
                     
-                    }
+
                 }
+                
         }
-        
+    }      
 
             
-
 
 
 
